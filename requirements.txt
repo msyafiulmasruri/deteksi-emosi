@@ -1,0 +1,10 @@
+streamlit==1.65.0
+tensorflow-cpu==2.21.0
+tf-keras==2.21.0
+numpy
+pandas
+pillow
+opencv-python-headless==4.13.0.92
+scikit-image
+lime
+huggingface_hub>=0.30.0,<2.0

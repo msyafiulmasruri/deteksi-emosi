@@ -1,0 +1,18 @@
+# Model berukuran besar disimpan di Hugging Face Hub, bukan GitHub.
+model/*.h5
+model/*.hdf5
+model/*.keras
+model/*.weights.h5
+
+# Python dan virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Rahasia lokal (jangan pernah diunggah ke GitHub)
+.streamlit/secrets.toml
+
+# File sistem/editor
+.DS_Store
+.vscode/
